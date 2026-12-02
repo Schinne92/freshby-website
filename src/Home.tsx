@@ -298,12 +298,12 @@ function Features({ scheme }: Scheme) {
                 <img src="/assets/freshby-icon.svg" alt="" />
                 <div className="title">Frischkäse läuft morgen ab</div>
                 <div className="body">Kühlschrank · MHD 2. Dezember</div>
-                <div className="actions"><span>Gegessen</span><span>Weggeworfen</span></div>
+                <div className="actions"><span>Gegessen</span><span>Weggeworfen</span><span>Noch da</span></div>
               </div>
             </div>
             <div className="text">
               <h3>Erinnerungen</h3>
-              <p>Zur Uhrzeit deiner Wahl, ein paar Tage vor dem MHD. Direkt in der Benachrichtigung tippst du auf „Gegessen“ oder „Weggeworfen“.</p>
+              <p>Zur Uhrzeit deiner Wahl, ein paar Tage vor dem MHD. Direkt in der Benachrichtigung tippst du auf „Gegessen“, „Weggeworfen“ oder „Noch da“.</p>
             </div>
           </Card>
           <Feature scheme={scheme} color="blue" title="Noch da?" icon={<><circle cx="12" cy="12" r="9" /><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01" /></>}>
